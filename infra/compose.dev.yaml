@@ -59,7 +59,7 @@ services:
   # only Docker. The infra profile keeps them out of the Dev Containers' services.
   # gcloud's sign-in lives in a volume, not in the host's ~/.config.
   gcloud:
-    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:593.0.0-alpine
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:594.0.1-alpine
     profiles: [infra]
     volumes:
       - ..:/workspaces/tasuki:cached
