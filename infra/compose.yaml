@@ -20,7 +20,7 @@ services:
   # Same major version as Neon in production (ADR-0015, ADR-0018).
   # Local credentials only; production uses Neon's connection string.
   postgres:
-    image: postgres:18
+    image: postgres:19
     ports:
       - "${POSTGRES_PORT:-5432}:5432"
     environment:
