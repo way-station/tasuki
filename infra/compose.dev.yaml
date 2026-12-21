@@ -70,7 +70,7 @@ services:
   # same volume. Infrastructure as code comes after the manual setup, so there are no .tf
   # files yet.
   terraform:
-    image: hashicorp/terraform:1.17.2
+    image: hashicorp/terraform:1.17.3
     profiles: [infra]
     volumes:
       - ..:/workspaces/tasuki:cached
